@@ -19,7 +19,7 @@ QCheck prueba la app de verdad, deja que la IA solo lea y proponga, y calcula el
 
 ## Vídeo
 
-[▶ Ver la demostración completa (58 s, MP4)](docs/video/qcheck-revision-apps-ia.mp4)
+[▶ Ver la demostración completa (58 s)](https://ivanmm-profesional.github.io/qcheck-revision-apps-ia/docs/video/qcheck-revision-apps-ia.mp4) · [MP4 en el repositorio](docs/video/qcheck-revision-apps-ia.mp4)
 
 ## Capturas
 
