@@ -1,7 +1,7 @@
 # QCheck — revisión automática de aplicaciones con IA gobernada
 
-> *Automated application review in which the AI only reads and proposes findings, while the final verdict is computed by deterministic rules.*
-> *Private codebase; this repository documents the design, governance controls and current status.*
+> *Revisión automática de aplicaciones en la que la IA solo lee y propone hallazgos, y el veredicto final lo calculan reglas fijas.*
+> *Código privado; este repositorio documenta el diseño, los controles de gobierno y el estado actual.*
 
 ![Demostración: la revisión termina y aparece el veredicto](docs/demo.gif)
 
@@ -115,7 +115,7 @@ flowchart TD
 - **Python 3.12:** Flask, pywebview, jsonschema, python-docx, fpdf2.
 - **Herramientas de calidad que orquesta:** ruff, pytest, pip-audit.
 - **Juez de IA:** Claude Code en modo no interactivo, con límite de gasto por revisión. Hay un segundo juez de otro proveedor previsto como validación cruzada opcional.
-- **Interfaz:** aplicación de escritorio sobre un servidor local, con HTML, CSS y JavaScript sin frameworks.
+- **Interfaz:** aplicación de escritorio sobre un servidor local, con HTML, CSS y JavaScript sin marcos de trabajo.
 - **Empaquetado:** PyInstaller e Inno Setup.
 - **Entorno aislado:** Windows Sandbox para probar instaladores.
 
